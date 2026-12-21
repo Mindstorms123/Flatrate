@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Flatrate"
+abstract: "Open-source app for Deutschlandticket users: connections, real-time data, connection rescue and offline wallet tickets, as web app and Android APK."
+authors:
+  - given-names: Leon
+    family-names: Wüste
+    orcid: "https://orcid.org/0009-0008-8764-7443"
+repository-code: "https://github.com/Mindstorms123/Flatrate"
+license: CC-BY-NC-4.0
+keywords:
+  - public transport
+  - Deutschlandticket
+  - Capacitor
+  - Android
