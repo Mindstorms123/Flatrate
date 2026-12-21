@@ -74,7 +74,7 @@ function ImpressumPage() {
 
       <Section title="Projekt">
         <p>
-          Flatrate ist ein nicht-kommerzielles Open-Source-Projekt. Der Quelltext ist öffentlich auf GitHub
+          Flatrate ist ein nicht-kommerzielles Projekt. Der Quelltext ist öffentlich auf GitHub
           einsehbar:{" "}
           <a
             href="https://github.com/Mindstorms123/Flatrate"
@@ -105,9 +105,9 @@ function ImpressumPage() {
 
       <Section title="Urheberrecht">
         <p>
-          Der Quelltext der App ist unter der Lizenz Creative Commons BY-NC 4.0 (Namensnennung, nicht
-          kommerziell) veröffentlicht; eine kommerzielle Nutzung ist ohne Zustimmung nicht erlaubt. Frühere
-          Angaben einer MIT-Lizenz in älteren Versionen waren ein Versehen. Fahrplandaten unterliegen den
+          Der Quelltext der App steht unter der PolyForm Noncommercial License 1.0.0; eine kommerzielle
+          Nutzung ist ohne Zustimmung nicht erlaubt. Versionen bis 1.14.1 erschienen unter Creative Commons
+          BY-NC 4.0; Angaben einer MIT-Lizenz in noch älteren Versionen waren ein Versehen. Fahrplandaten unterliegen den
           Nutzungsbedingungen der jeweiligen Datenquellen (Transitous, DELFI e.V., Verkehrsverbünde).
         </p>
       </Section>
